@@ -96,6 +96,12 @@
   .hero-badges strong{
     display:block; color:var(--cream); font-family:'Fraunces', serif; font-weight:600; font-size:1.5rem;
   }
+  .pricing-link{
+    display:inline-block; margin-top:32px; color:var(--muted); font-size:0.85rem;
+    border-bottom:1px solid var(--line); padding-bottom:2px;
+    transition:color .2s ease, border-color .2s ease;
+  }
+  .pricing-link:hover, .pricing-link:focus-visible{ color:var(--gold); border-color:var(--gold); }
   section{ padding:clamp(64px, 10vw, 100px) 0; border-bottom:1px solid var(--line); }
   section:last-of-type{ border-bottom:none; }
   .section-head{ max-width:640px; margin-bottom:clamp(36px, 6vw, 56px); }
@@ -120,6 +126,26 @@
   .frame:before{ top:8px; }
   .frame:after{ bottom:8px; }
   .cover-note{ margin-top:28px; color:var(--muted); font-size:0.95rem; font-style:italic; }
+  .price-list{ margin-top:8px; }
+  .price-row{
+    display:flex; align-items:baseline; flex-wrap:wrap; gap:6px 20px;
+    padding:20px 0; border-bottom:1px solid var(--line);
+  }
+  .price-row:first-of-type{ border-top:1px solid var(--line); }
+  .price-event{ font-family:'Fraunces', serif; font-weight:600; font-size:1.15rem; flex:1 1 220px; }
+  .price-duration{ color:var(--muted); font-size:0.85rem; flex:0 0 auto; }
+  .price-amount{
+    font-family:'Fraunces', serif; font-weight:600; color:var(--gold);
+    font-size:1.3rem; flex:0 0 auto; margin-left:auto;
+  }
+  .price-note{ width:100%; color:var(--muted); font-size:0.82rem; }
+  .price-addons{ margin-top:32px; display:flex; gap:14px; flex-wrap:wrap; }
+  .addon-pill{
+    border:1px solid var(--line); border-radius:30px; padding:10px 20px;
+    font-size:0.85rem; color:var(--muted);
+  }
+  .addon-pill strong{ color:var(--gold); font-weight:600; }
+  .price-footnote{ margin-top:32px; color:var(--muted); font-size:0.88rem; font-style:italic; }
   .spotlight{ background:var(--bg-alt); }
   .spot-card{
     border:1.5px solid var(--gold); border-radius:18px; padding:clamp(28px, 5vw, 56px);
@@ -191,6 +217,7 @@
         <a class="btn btn-solid" href="#offer">Claim the free shoot</a>
         <a class="btn btn-outline" href="#contact">DM for a quote</a>
       </div>
+      <a class="pricing-link" href="#pricing">See full pricing ↓</a>
       <div class="hero-badges">
         <div><strong>New</strong>Studio, ready to shoot</div>
         <div><strong>2</strong>Photographers on request</div>
@@ -213,6 +240,70 @@
         <div class="frame"><span class="fno">05</span><h3>Anniversaries</h3></div>
       </div>
       <p class="cover-note reveal">...and any moment worth capturing. If it matters to you, it's worth a call.</p>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Pricing</span>
+        <h2>Simple, honest pricing.</h2>
+      </div>
+      <div class="price-list reveal">
+        <div class="price-row">
+          <span class="price-event">Mini / Portrait Session</span>
+          <span class="price-duration">1 hour</span>
+          <span class="price-amount">£40</span>
+          <span class="price-note">~20 edited photos</span>
+        </div>
+        <div class="price-row">
+          <span class="price-event">Birthday Party</span>
+          <span class="price-duration">2 hours</span>
+          <span class="price-amount">£70</span>
+          <span class="price-note">~50 edited photos</span>
+        </div>
+        <div class="price-row">
+          <span class="price-event">Engagement / Couple Shoot</span>
+          <span class="price-duration">1.5 hours</span>
+          <span class="price-amount">£60</span>
+          <span class="price-note">~30 edited photos</span>
+        </div>
+        <div class="price-row">
+          <span class="price-event">Anniversary Shoot</span>
+          <span class="price-duration">2 hours</span>
+          <span class="price-amount">£75</span>
+          <span class="price-note">~40 edited photos</span>
+        </div>
+        <div class="price-row">
+          <span class="price-event">Ceremony</span>
+          <span class="price-duration">2–3 hours</span>
+          <span class="price-amount">£100</span>
+          <span class="price-note">Christenings, naming days &amp; similar — ~60 edited photos</span>
+        </div>
+        <div class="price-row">
+          <span class="price-event">Celebration / Party</span>
+          <span class="price-duration">2–3 hours</span>
+          <span class="price-amount">£90</span>
+          <span class="price-note">~60 edited photos</span>
+        </div>
+        <div class="price-row">
+          <span class="price-event">Half-Day Event</span>
+          <span class="price-duration">4 hours</span>
+          <span class="price-amount">£150</span>
+          <span class="price-note">~100 edited photos</span>
+        </div>
+        <div class="price-row">
+          <span class="price-event">Wedding — Full Day</span>
+          <span class="price-duration">6–8 hours</span>
+          <span class="price-amount">£250–£320</span>
+          <span class="price-note">Full-day coverage, 200+ edited photos</span>
+        </div>
+      </div>
+      <div class="price-addons reveal">
+        <span class="addon-pill">Extra hour: <strong>+£30</strong></span>
+        <span class="addon-pill">Second photographer: <strong>+£40</strong></span>
+      </div>
+      <p class="price-footnote reveal">Launch pricing while the portfolio grows — nothing listed here is set in stone. DM for a custom quote on anything not covered above.</p>
     </div>
   </section>
 
